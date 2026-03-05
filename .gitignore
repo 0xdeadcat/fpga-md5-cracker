@@ -1,0 +1,7 @@
+build/
+.Xil/
+.claude/
+vivado*.jou
+vivado*.log
+vivado*.backup.*
+*.str
